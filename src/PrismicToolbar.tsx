@@ -12,6 +12,13 @@ export type PrismicToolbarProps = {
 	repositoryName: string
 
 	/**
+	 * The host of the Prismic platform the repository lives on, such as `"eu.prismic.io"`.
+	 *
+	 * @defaultValue `"prismic.io"`
+	 */
+	host?: string
+
+	/**
 	 * Called when the Prismic toolbar triggers a preview update. This happens when the previewed
 	 * content changes.
 	 *
@@ -41,9 +48,9 @@ export type PrismicToolbarProps = {
  * @see Learn how to set up preview functionality and the toolbar's role in preview sessions: {@link https://prismic.io/docs/previews}
  */
 export const PrismicToolbar: FC<PrismicToolbarProps> = (props) => {
-	const { repositoryName, onPreviewUpdate, onPreviewEnd } = props
+	const { repositoryName, host, onPreviewUpdate, onPreviewEnd } = props
 
-	const src = getToolbarSrc(repositoryName)
+	const src = getToolbarSrc(repositoryName, { host })
 
 	const onPreviewUpdateRef = useRef(onPreviewUpdate)
 	const onPreviewEndRef = useRef(onPreviewEnd)
