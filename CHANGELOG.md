@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [3.6.0](https://github.com/prismicio/prismic-react/compare/v3.5.1...v3.6.0) (2026-12-17)
+
+
+### Features
+
+* add a host prop to PrismicToolbar ([#317](https://github.com/prismicio/prismic-react/issues/317)) ([3ac12a5](https://github.com/prismicio/prismic-react/commit/3ac12a565d67d3158a1f34a6739e3922fb39f85b))
+
 ## [3.5.1](https://github.com/prismicio/prismic-react/compare/v3.5.0...v3.5.1) (2026-09-30)
 
 
