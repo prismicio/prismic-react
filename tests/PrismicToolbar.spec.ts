@@ -15,6 +15,22 @@ test("includes the repository name in the script element", async ({ appPage }) =
 	)
 })
 
+test("loads the toolbar for the given host and loads it again when the host changes", async ({
+	page,
+	appPage,
+}) => {
+	await page.goto("/PrismicToolbar/host")
+	await expect
+		.poll(() => appPage.getToolbarScriptParam("repo"))
+		.toBe(`${appPage.repository.domain}.wroom.io`)
+
+	await page.getByRole("button", { name: "Use prismic.io" }).click()
+
+	await expect(
+		page.locator(`script[src$="prismic.js?repo=${appPage.repository.domain}"]`),
+	).toHaveCount(1)
+})
+
 test("calls onPreviewUpdate when prismicPreviewUpdate is dispatched", async ({ page }) => {
 	await page.goto("/PrismicToolbar/preview-events")
 

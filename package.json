@@ -54,7 +54,7 @@
 	},
 	"devDependencies": {
 		"@playwright/test": "^1.66.0",
-		"@prismicio/client": "^7.23.1",
+		"@prismicio/client": "^7.24.0",
 		"@prismicio/types-internal": "^3.17.2",
 		"@types/react": "^19.3.3",
 		"@types/react-dom": "^19.3.0",
@@ -68,7 +68,7 @@
 		"typescript": "^7.0.2"
 	},
 	"peerDependencies": {
-		"@prismicio/client": "^7",
+		"@prismicio/client": "^7.24.0",
 		"react": "^18 || ^19"
 	},
 	"engines": {
