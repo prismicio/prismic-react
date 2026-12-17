@@ -7,7 +7,7 @@
 		"start": "next start --port=4321"
 	},
 	"dependencies": {
-		"@prismicio/client": "7.23.2-pr.514.947ef2a",
+		"@prismicio/client": "^7.24.0",
 		"@prismicio/react": "*",
 		"next": "16.5.1",
 		"react": "19.3.1",
