@@ -15,7 +15,7 @@ test("includes the repository name in the script element", async ({ appPage }) =
 	)
 })
 
-test("loads the toolbar for the given host and reloads it when the host changes", async ({
+test("loads the toolbar for the given host and loads it again when the host changes", async ({
 	page,
 	appPage,
 }) => {
